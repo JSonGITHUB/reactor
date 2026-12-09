@@ -85,6 +85,6 @@
     "./lib/tokenize": "./lib/tokenize/index.js"
   },
   "overrides": {
-    "node-forge": "^1.4.3"
+    "node-forge": "^1.4.4"
   }
 }
